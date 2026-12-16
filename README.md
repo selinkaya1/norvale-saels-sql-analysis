@@ -1,4 +1,4 @@
-# Norvale car sales | SQL analysis
+# How well is Norvale Sales doing in 2024/2025? 
 
 ## Goal
 Understand where sales revenue comes from and identify opportunities for stock and staffing decisions.
