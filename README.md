@@ -42,9 +42,9 @@ Tuesday led revenue at £6,794,020, while Wednesday led volume with 233 cars. Us
 ![Day of week](images/q6.png)
 
 ## Recommendations
-- Plan stock and marketing ahead of March and September peaks.
-- Maintain mid-range and Terra availability, checking profitability before expanding stock.
-- Investigate regional performance gaps and review staffing using revenue and sales volume.
+- Prepare for seasonal demand: March and September generated 30.7% of total revenue. Increase stock availability, staffing and targeted marketing ahead of these peak months to maximise sales opportunities.
+- Prioritise high-performing vehicles: Mid-range cars generated £21.88 million in revenue, while Terra was the highest-revenue model at £8.43 million. Prioritise their availability while monitoring profit margins and stock turnover.
+- Improve regional performance: The North generated £2.86 million more revenue than South West & Wales. Investigate differences in customer demand, stock availability and sales strategies, and test successful practices from the North in lower-performing regions.
 
 ## SQL queries
 [View the SQL analysis](norvale_analysis.sql). Run the script on a local copy of the database containing the Sales table.
