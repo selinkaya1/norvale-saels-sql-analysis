@@ -1,4 +1,5 @@
 # How well is Norvale Sales doing in 2024/2025? 
+Where does Norvale's money come from, and where should it focus next? Answered 6 business questions about two years of car sales using SQL.
 
 ## Goal
 Understand where sales revenue comes from and identify opportunities for stock and staffing decisions.
